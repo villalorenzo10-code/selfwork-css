@@ -1,0 +1,273 @@
+*{
+    font-family: roboto, sans-serif;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+h1, h3, h5{
+    font-family: Montserrat, sans-serif;
+    color: #ffffff;
+    padding: 0;
+    margin: 0;
+    
+}
+
+nav{
+    background-color: rgb(11, 12, 21);
+    color: white;
+    position: sticky;
+    top: 0px;
+    width: 100%;
+}
+
+h5{
+    color: yellow;
+}
+
+nav ul{
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    margin: 0 ;
+    height: 70px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+nav li{
+    list-style: none;
+    margin: 0px 20px;
+    
+    
+}
+
+
+.linetta :hover{
+    cursor: pointer;
+    border-bottom: 2px solid yellow;
+    
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 10px;
+    
+}
+
+
+.immagine{
+    width: 500px;
+    height: 350px;
+    
+}
+
+
+
+
+
+
+
+
+
+article{
+    width: 30%;
+    display: inline-block;
+    padding: 20px;
+    height: 70vh;
+    text-align: center;
+}
+
+.flex{
+    display: flex;
+    justify-content: space-between;
+    min-height: 70vh ;
+    align-items: start;
+    margin-bottom: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+    
+}
+
+.art-flex{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: start;
+}
+
+
+
+
+.intestazione{
+    background-image: url(https://aulab.it/build/assets/grid04-DH9I6gw7.webp);
+    height: 500px;
+    background-position: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 400px;
+}
+
+.home{
+    font-size: 50px;
+}
+
+main{
+    background-image: url(https://aulab.it/build/assets/grid04-DH9I6gw7.webp);
+    margin: 0;
+    padding: 0;
+    
+    
+}
+
+p{
+    color: #ffffff;
+}
+
+
+
+.blog{
+    margin-top: 0;
+    margin-left: 20px;
+    margin-bottom: 70px;
+    
+}
+
+.leggitutto{
+    background-color: #5c3c77;
+    color: white;
+    padding: 10px 20px;
+}
+
+.leggitutto:hover{
+    background-color: yellow;
+    color: black;
+}
+
+.freccetta{
+    height: 70px;
+    width: 70px;
+    border-radius: 15px;
+    background-color: yellow;
+    background-image: url(./media/freccia.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: fixed;   
+    bottom: 20px;      
+    right: 20px;       
+    z-index: 1000;     
+    cursor: pointer;
+}
+
+
+
+
+/* ---------------- IPAD / TABLET ---------------- */
+@media screen and (max-width: 1024px){
+
+    /* Sezioni articoli */
+    .flex{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+        margin: 40px;
+    }
+
+    article{
+        width: 45%;   /* 2 articoli per riga */
+        height: auto;
+        padding: 15px;
+    }
+
+    .immagine{
+        width: 100%;
+        height: auto;
+    }
+
+    /* Header */
+    .intestazione{
+        height: 400px;
+        padding-top: 220px;
+    }
+
+    .home{
+        font-size: 38px;
+    }
+
+}
+
+@media screen and (max-width: 600px){
+
+    /* MENU */
+
+    nav{
+        position: static;
+    }
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    nav li{
+        margin: 10px 0;
+    }
+
+    .logo{
+        position: static;
+        width: 150px;
+        margin: 10px auto;
+        display: block;
+    }
+
+    /* HEADER */
+    .intestazione{
+        height: 250px;
+        padding-top: 150px;
+    }
+
+    .home{
+        font-size: 25px;
+    }
+
+    /* ARTICOLI */
+    .flex{
+        flex-direction: column;
+        margin: 20px;
+    }
+
+    article{
+        width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+
+    .immagine{
+        width: 100%;
+        height: auto;
+    }
+
+    h3{
+        font-size: 18px;
+    }
+
+    p{
+        font-size: 14px;
+    }
+
+    .leggitutto{
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+
+}
+
